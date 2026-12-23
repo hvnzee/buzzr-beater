@@ -630,7 +630,7 @@ const view={
 <div class="card"><h3>Your stats</h3><div id="snmine" class="mystats"><p class="none">Play a match to start your record.</p></div>
 <h3 class="sub">Top players</h3><ol class="toplist" id="sntop"><li class="none">Loading...</li></ol></div>
 </div>
-<p class="fine">${QS.length} categories, from basketball basics anyone can play (moves, fouls, positions, slang) to deep NBA history. NBA answers are checked against Basketball-Reference records of every NBA, ABA and BAA player (${esc(window.SNCats.src.split(', through ')[1]||'')}). Close spellings, nicknames and last names count, but only when it's clear who you mean. For basics prompts, and for brand-new players on "this season" prompts, an answer we haven't listed goes to Claude as the referee, and the fuse pauses while it decides.</p>
+<p class="fine">${QS.length} categories, from basketball basics anyone can play (moves, fouls, positions, slang) to deep NBA history. NBA answers are checked against Basketball-Reference records of every NBA, ABA and BAA player (${esc(window.SNCats.src.split(', through ')[1]||'')}). Close spellings, nicknames and last names count, but only when it's clear who you mean.</p>
 </section>`;
     const me_=()=>({name:prof.name.trim()||'Your name',av:NC.norm(prof)});
     const upd=()=>{prof.name=$('snname').value;save('nova-profile',prof);$('snprev').innerHTML=tcard(me_(),{badge:'All free',foot:`<span>${NC.CHARS[NC.norm(prof).k].n}</span><span>#${NC.fmtNum(prof.n)}</span>`})};
