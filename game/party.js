@@ -1,4 +1,4 @@
-// Supernova: multiplayer party mode for BUZZR BEATER.
+// Supernova: multiplayer party mode for HOT ROCK.
 // One player's page is the host (it holds a short lease on the room and renews it).
 // The host alone writes the room document: turns, the hidden fuse, hearts, scores.
 // Each player writes only their own player document (profile and their latest answer).

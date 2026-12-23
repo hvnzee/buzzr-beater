@@ -1,4 +1,4 @@
--- BUZZR BEATER online backend.
+-- HOT ROCK online backend.
 -- Visitors never touch tables directly: they may only call the bb_* functions below.
 -- Each browser keeps a random secret; its public player id is a hash of that secret, so nobody can act as someone else.
 create schema if not exists bb;

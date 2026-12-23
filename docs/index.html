@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BUZZR BEATER: Supernova League</title>
-<meta name="description" content="BUZZR BEATER: a fast NBA trivia party game. Share a room code and name an answer before the ball blows. Free, no account needed.">
-<meta property="og:title" content="BUZZR BEATER">
+<title>HOT ROCK: NBA Trivia Party</title>
+<meta name="description" content="Hot Rock: a fast NBA trivia party game. Share a room code and name an answer before the ball blows. Free, no account needed.">
+<meta property="og:title" content="HOT ROCK">
 <meta property="og:description" content="NBA trivia hot potato. Share a room code and name an answer before the ball blows.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,7 +23,7 @@
 <svg class="ast" viewBox="0 0 60 60"><path d="M8 30 L16 10 L38 6 L54 22 L50 46 L26 54 L10 46 Z" fill="#2A2350" stroke="#070818" stroke-width="5" stroke-linejoin="round"/><path d="M18 14 L36 10 L30 22 Z" fill="#4A3F84"/><circle cx="34" cy="36" r="6" fill="#1C1740"/></svg>
 </div>
 <header><div class="wrap top">
-<div><h1>Buzzr <span>Beater</span></h1><p class="tag">Supernova League: zero-g streetball trivia. Name it, pass it, don't get caught holding the ball.</p></div>
+<div><h1>Hot <span>Rock</span></h1><p class="tag">Supernova League: zero-g streetball trivia. Name it, pass it, don't get caught holding the ball.</p></div>
 <div class="navrow"><nav class="modes" aria-label="Game modes"><a href="#party" id="mparty">Supernova party</a><a href="#daily" id="msolo">Daily trivia</a></nav><button type="button" class="sfxbtn" data-sfx-toggle aria-pressed="true" aria-label="Sound effects"><svg viewBox="0 0 9 8" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 3h2V2h1V1h1V0h1v8H4V7H3V6H2V5H0z" fill="currentColor"/><path class="w" d="M6 2h1v1H6zM7 1h1v1H7zM6 5h1v1H6zM7 6h1v1H7zM7 3h1v2H7zM8 2h1v4H8z" fill="currentColor"/></svg><span>Sound on</span></button></div>
 <div class="stats" id="solostats">
 <div class="clock" id="clk"><b id="tm">24</b><small>Shot clock</small></div>
@@ -370,7 +370,7 @@ function render(){
   $('again').onclick=()=>{S=newGame('practice');render()};
   $('home').onclick=()=>{S={phase:'intro',picks:[]};render()};
 }
-function shareText(){return `BUZZR BEATER ${S.mode==='daily'?'#'+S.day:'practice'} 🏀 ${S.score}/${N*100}\n`+S.picks.map(p=>tierOf(p.pts).e).join('')+'\nDeepest: '+(tierOf(Math.max(0,...S.picks.map(p=>p.pts))).n)}
+function shareText(){return `HOT ROCK ${S.mode==='daily'?'#'+S.day:'practice'} 🏀 ${S.score}/${N*100}\n`+S.picks.map(p=>tierOf(p.pts).e).join('')+'\nDeepest: '+(tierOf(Math.max(0,...S.picks.map(p=>p.pts))).n)}
 async function copy(t){try{await navigator.clipboard.writeText(t);$('hint').textContent='Copied. Paste it in your group chat.'}catch(e){$('hint').textContent='Copy was blocked here. Select the text above and copy it.'}$('hint').className='hint'}
 
 function commit(i,raw){

@@ -1,4 +1,4 @@
-# BUZZR BEATER
+# HOT ROCK
 
 An NBA trivia party game. Share a room code and name an answer before the ball blows.
 
